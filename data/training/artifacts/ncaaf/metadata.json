@@ -1,15 +1,15 @@
 {
-  "trainedAt": "2026-12-21T22:07:45.286Z",
-  "sampleSize": 7672779,
+  "trainedAt": "2026-12-22T20:07:35.636Z",
+  "sampleSize": 7622652,
   "version": "training-v2",
-  "trainSampleSize": 5958448,
-  "testSampleSize": 1714331,
+  "trainSampleSize": 5919171,
+  "testSampleSize": 1703481,
   "testMetrics": {
-    "sampleSize": 1714331,
+    "sampleSize": 1703481,
     "bucketsEvaluated": 5,
-    "logLoss": 0.2001574046550815,
-    "baselineLogLoss": 0.25970910403478914,
-    "brier": 0.05158458850186791,
-    "accuracy": 0.9390578598882013
+    "logLoss": 0.20009254978249413,
+    "baselineLogLoss": 0.2597111175886036,
+    "brier": 0.051551124196683014,
+    "accuracy": 0.9391352178274955
   }
 }
